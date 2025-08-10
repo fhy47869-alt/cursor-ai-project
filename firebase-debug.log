@@ -1,0 +1,39 @@
+[debug] [2025-08-10T16:43:23.650Z] ----------------------------------------------------------------------
+[debug] [2025-08-10T16:43:23.652Z] Command:       C:\Program Files\nodejs\node.exe C:\Users\fhy\AppData\Roaming\npm\node_modules\firebase-tools\lib\bin\firebase.js login:ci --no-localhost
+[debug] [2025-08-10T16:43:23.652Z] CLI Version:   14.12.0
+[debug] [2025-08-10T16:43:23.652Z] Platform:      win32
+[debug] [2025-08-10T16:43:23.652Z] Node Version:  v22.18.0
+[debug] [2025-08-10T16:43:23.652Z] Time:          Sun Aug 10 2025 19:43:23 GMT+0300 (莫斯科标准时间)
+[debug] [2025-08-10T16:43:23.653Z] ----------------------------------------------------------------------
+[debug] 
+[warn] !  Authenticating with a `login:ci` token is deprecated and will be removed in a future major version of `firebase-tools`. Instead, use a service account key with `GOOGLE_APPLICATION_CREDENTIALS`: https://cloud.google.com/docs/authentication/getting-started 
+[debug] [2025-08-10T16:43:23.780Z] >>> [apiv2][query] POST https://auth.firebase.tools/attest [none]
+[debug] [2025-08-10T16:43:23.781Z] >>> [apiv2][body] POST https://auth.firebase.tools/attest {"session_id":"1a21a976-8e2d-42f4-8970-9289ad1b6f41"}
+[debug] [2025-08-10T16:43:24.262Z] <<< [apiv2][status] POST https://auth.firebase.tools/attest 200
+[debug] [2025-08-10T16:43:24.263Z] <<< [apiv2][body] POST https://auth.firebase.tools/attest {"token":"OH4gJUM3uODNhHDF1AijRF5FS2zaHN0yA-DRsdVmmVk"}
+[info] 
+[info] To sign in to the Firebase CLI:
+[info] 
+[info] 1. Take note of your session ID:
+[info] 
+[info]    1A21A
+[info] 
+[info] 2. Visit the URL below on any device and follow the instructions to get your code:
+[info] 
+[info]    https://auth.firebase.tools/login?code_challenge=dNYnz9_x1ovseI5DXcWxAnNDo_liHaqzyqq4tzOxNDA&session=1a21a976-8e2d-42f4-8970-9289ad1b6f41&attest=OH4gJUM3uODNhHDF1AijRF5FS2zaHN0yA-DRsdVmmVk
+[info] 
+[info] 3. Paste or enter the authorization code below once you have it:
+[info] 
+[debug] [2025-08-10T16:45:13.285Z] ExitPromptError: User force closed the prompt with SIGINT
+    at Interface.sigint (C:\Users\fhy\AppData\Roaming\npm\node_modules\firebase-tools\node_modules\@inquirer\core\dist\commonjs\lib\create-prompt.js:101:37)
+    at Interface.emit (node:events:518:28)
+    at Interface.emit (node:domain:489:12)
+    at [_ttyWrite] [as _ttyWrite] (node:internal/readline/interface:1132:18)
+    at ReadStream.onkeypress (node:internal/readline/interface:271:20)
+    at ReadStream.emit (node:events:530:35)
+    at ReadStream.emit (node:domain:489:12)
+    at emitKeys (node:internal/readline/utils:370:14)
+    at emitKeys.next (<anonymous>)
+    at ReadStream.onData (node:internal/readline/emitKeypressEvents:64:36)
+[error] 
+[error] Error: An unexpected error has occurred.
